@@ -4,4 +4,4 @@ The Wiki Home Page provides instructions for just getting the base Arcade Simple
 1. [Download and Install Git](https://git-scm.com/downloads)
 2. Run **Git Bash**
 3. Type **git clone** https://github.com/professorf/ArcadeSimplex.git
-
+![Git Clone](git-clone.png)

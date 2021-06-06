@@ -1,7 +1,20 @@
 The Wiki Home Page provides instructions for just getting the base Arcade Simplex example working. But to easily checkout and modify the extensions, you should do the following:
 
-#  One Time Software Setup
-1. [Download and Install Git](https://git-scm.com/downloads)
-2. Run **Git Bash**
-3. Type **git clone** https://github.com/professorf/ArcadeSimplex.git
-![Git Clone](git-clone.png)
+#  One Time Software and Setup
+1. [Download and Install Git](https://git-scm.com/downloads). Once downloaded…
+
+2. Run: **Git Bash**
+![git bash](git-bash.png)
+
+3. Type: **git clone** https://github.com/professorf/ArcadeSimplex.git
+![git clone](git-clone.png)
+
+# Everytime you Run Git Bash
+1. Type: **cd ArcadeSimplex**
+![cd ArcadeSimplex](cd-arcade-simplex.png)
+
+2. Type: **start firefox ./arcadesimplex.html**
+![start firefox ./arcadesimplex.html](arcadesimplex.png)
+
+3. Type: *t* (optional, switches to top view)
+![t](top-view.png)

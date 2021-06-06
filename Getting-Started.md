@@ -16,5 +16,14 @@ The Wiki Home Page provides instructions for just getting the base Arcade Simple
 2. Type: **start firefox ./arcadesimplex.html**
 ![start firefox ./arcadesimplex.html](arcadesimplex.png)
 
-3. Type: *t* (optional, switches to top view)
-![t](top-view.png)
+3. Type: *t* — optional, switches to top view
+![top view](top-view.png)
+
+**CONTROLS**
+
+*    W,A,S,D: Forward, Rotate counter-clockwise, Backwards, Rotate clockwise
+*    Enter: Fire
+*    T: Top View
+*    Arrow Keys—Up, Down, Left Right: Zoom In,Out; Pan Left, Right
+*    Left-mouse click & drag in window: Orbit
+*    Ctrl-R: Restart the game

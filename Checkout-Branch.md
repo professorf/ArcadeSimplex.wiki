@@ -22,7 +22,7 @@ As an example, I'll show you the steps to checkout the branch _VSplitHitMissiles
 ![git start firefox](VSplitHitMissiles.png)
 
 3. Type: *t* — optional, switches to top view
-![top view](VSplitHitMissiles-top.png)
+![top view](VSplitHitMissiles-Top.png)
 
 **CONTROLS**
 
